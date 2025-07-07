@@ -35,19 +35,14 @@ GUI application
 Media player application
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+TBD
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-Application X code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Buildroot or Yocto Repository will be hosted at [Link](https://github.com/hosa200/https-github.com-hosa200-Interactive-Smart-Display-for-Refrigerator-buildroot)
+Application X code will be hosted in in a repository at [Link](https://github.com/hosa200/Interactive-Smart-Display-for-Refrigerator)
 
 # Team project members:
 Hossam Batekh
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule](https://github.com/users/hosa200/projects/1/views/1)
