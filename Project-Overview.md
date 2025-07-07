@@ -15,7 +15,7 @@ Replace paper notes and sticky pads with an eco-friendly, modern alternative
 
 Central family hub for reminders, shopping lists, and media
 
-TBD: block diagram
+![](https://iili.io/F0RB99V.png)
 
 # Target Build System
 buildroot will be used.
