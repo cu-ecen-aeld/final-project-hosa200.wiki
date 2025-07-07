@@ -1,22 +1,38 @@
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+### 🎯 Project Goals:
+
+Interactive Smart Display for Refrigerator:
+
+Display fixed images (family photos, inspirational quotes, etc.)
+
+Play music via Bluetooth or local storage
+
+Act as a digital whiteboard for to-do lists and reminders
+
+### 🧠 Motivation:
+
+Replace paper notes and sticky pads with an eco-friendly, modern alternative
+
+Central family hub for reminders, shopping lists, and media
+
+TBD: block diagram
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+buildroot will be used.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+1x Raspberry pi 2 (Link)
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+N/A
 
-Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+# Previously Discussed Content
+The Buildroot content will be relied on. Also, the driver code created in class and ldd3 will be used to guide driver development.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+Touch screen driver development 
+GUI application
+Media player application
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
@@ -30,11 +46,8 @@ Application X code will be hosted in in a repository at [TBD]
 
 We request X additional repositories for application Y and Z.
 
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
 # Team project members:
-TBD: list members. List high level role in the project for each member
+Hossam Batekh
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
